@@ -1,0 +1,14 @@
+.env
+.env.*
+kaggle.json
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/
+outputs/
+*.csv
+*.npz
+*.pkl
+*.pt
+*.pth
+*.safetensors

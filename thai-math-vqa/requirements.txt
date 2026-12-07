@@ -1,0 +1,8 @@
+# Install on the LANTA login node (see setup_lanta.sh). vLLM pulls a matching
+# torch+CUDA build automatically, so do NOT pin torch here.
+vllm>=0.7.2
+transformers>=4.49.0
+qwen-vl-utils[decord]
+accelerate
+pillow
+huggingface_hub[hf_transfer]
